@@ -33,10 +33,10 @@
       "files": [
         {
           "target": ".github/workflows/ghwm-update.yaml",
-          "source_hash": "sha256:0364a8795042848285a293c048ecb7580e5efd810b634443103ec04ef432d60c"
+          "source_hash": "sha256:fb454bfb3ed7bd0e4e3b62799beb4d159210e0c5d684826e9bb1d9a578c9dfff"
         }
       ],
-      "version": "1.0.3"
+      "version": "1.0.7"
     },
     {
       "name": "super-linter",
@@ -44,10 +44,10 @@
       "files": [
         {
           "target": ".github/workflows/super-linter.yaml",
-          "source_hash": "sha256:192a23319d814bd75ab212832829c396a4a3c8eb4ad9a9e9b1e298ddba940848"
+          "source_hash": "sha256:60791358412c2bf8364b0a30925c50e8c39ae6beb27b580699dec5b165025a34"
         }
       ],
-      "version": "2.0.5"
+      "version": "2.0.7"
     },
     {
       "name": "super-linter-lean",
@@ -55,10 +55,10 @@
       "files": [
         {
           "target": ".github/workflows/super-linter-lean.yaml",
-          "source_hash": "sha256:6baa47696839d57cdd026b7507d179fbb747b3e6baf0646b0bc0fb164b1b5de0"
+          "source_hash": "sha256:ecf84b2f9a9995b88f455ff81adeb690b5389ca9389beaa2b586bb29d71709ec"
         }
       ],
-      "version": "1.0.5"
+      "version": "1.0.8"
     }
   ]
 }
